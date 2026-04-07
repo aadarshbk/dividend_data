@@ -22,7 +22,7 @@ pip install selenium pandas webdriver-manager
 ## Run Script
 
 ```bash
-python scraper.py
+python fetcher.py
 ```
 
 ## Output
